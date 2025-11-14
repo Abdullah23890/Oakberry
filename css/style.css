@@ -1,0 +1,1366 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    color: black;
+    background-color: white;
+}
+
+   /* Preloader Overlay */
+    #preloader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 100vw;
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    /* Spinner */
+    .spinner {
+      width: 120px;
+      height: 120px;
+      border-left: 12px solid orange;
+      border-top: 12px solid navy;
+      border-right: 12px solid peru;
+      border-bottom: 12px solid plum;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    /* Animation */
+    @keyframes spin {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+.container-main-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 6rem;
+    width: auto;
+    background-color: #0B1D51;
+}
+
+.location-nav{
+    text-align: center;
+    margin-top: 1rem;
+    height: 4rem;
+    width: 6rem;
+    background-color: #0B1D51;
+    color:white;
+    font-size: 1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;   
+         transition: all;
+      transition-timing-function: linear;
+    transition-duration: 4s;
+}
+
+.contact-nav{
+    text-align: center;
+    margin-top: 1rem;
+    height: 4rem;
+    width: 8rem;
+     transition: all;
+    transition-timing-function: linear;
+    transition-duration: 4s;
+    background-color: #0B1D51;
+    color:white;
+    font-size: 1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;   
+}
+
+.social-nav{
+    text-align: center;
+    margin-top: 1rem;
+    height: 4rem;
+    width: 14rem;
+    background-color: #0B1D51;
+    color:white;
+    font-size: 1rem;
+     transition: all;
+    transition-timing-function: linear;
+    transition-duration: 4s;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;   
+}
+
+.navbar-toggler{
+    background-color: orange;
+    color: white;
+    font-family: monospace;
+}
+.navbar-toggler-icon{
+       background-color: orange;
+}
+
+.nav-item{
+    font-size: 1.5rem;
+    color: black;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    transition: all;
+    transition-timing-function: step-start;
+    transition-duration: 4s;
+}
+
+.logo-img{
+    width: 10rem;
+    height: 4rem;
+    animation: animate1 4s ease-in infinite;
+}
+
+a{
+    text-decoration: none;
+}
+
+.button-nav-search{
+    height: 2.5rem;
+    width: 12rem;
+    background-color: green;
+    border-radius: 2rem;
+    cursor: cell;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all;
+    transition-timing-function: step-start;
+    transition-duration: 4s;
+}
+
+.img-head{
+    font-size: 2rem;
+    color: black;
+}
+
+.two-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.buy-prop{
+    width: 10rem;
+    height: 2.5rem;
+    background-color:gray;
+    color: navy;
+    border-radius:2rem ;
+    margin-top: -7rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.rent-prop{
+    width: 10rem;
+        border-radius:2rem ;
+    height: 2.5rem;
+    background-color:green;
+    color: white;
+    margin-left: 0.5rem;
+    margin-top: -7rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.five-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.one-buttons{
+    height: 4rem;
+      width: 12rem;
+    font-size: 1rem;
+    color: black;
+    margin-right: 3px;
+        border-radius:2rem ;
+       display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aqua;
+    font-family: monospace;
+    transition: all;
+    transition-timing-function: ease-in;
+}
+
+.two-buttons{
+    height: 4rem;
+      width: 12rem;
+      margin-right: 3px;
+          border-radius:2rem ;
+    font-size: 1rem;
+    color: black;
+       display: flex;
+    align-items: center;
+    justify-content: center;
+         background-color: aqua;
+    font-family: monospace;
+        transition: all;
+    transition-timing-function: ease-in;
+}
+
+.three-buttons{
+    height: 4rem;
+      width: 12rem;
+       margin-right: 3px;
+    font-size: 1rem;
+    color: black;
+        border-radius:2rem ;
+       display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: monospace;
+         background-color: aqua;
+             transition: all;
+    transition-timing-function: ease-in;
+}
+
+.four-buttons{
+    height: 4rem;
+    width: 12rem;
+     margin-right: 3px;
+    font-size: 1rem;
+    color: black;
+    font-family: monospace;
+        border-radius:2rem ;
+       display: flex;
+    align-items: center;
+    justify-content: center;
+       background-color: aqua;
+           transition: all;
+    transition-timing-function: ease-in;
+}
+
+.five-buttons{
+    height: 4rem;
+    width: 12rem;
+    color:wheat;
+    background-color: green;
+    font-family: monospace;
+        border-radius:2rem ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        transition: all;
+    transition-timing-function: ease-in;
+}
+
+.oakberry-cate{
+    text-align: center;
+    font-size: 2rem;
+    color: green;
+    font-family: monospace;
+    margin-top: 5rem;
+}
+
+.explore{
+    text-align: center;
+    font-size: 3rem;
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 1rem;
+transition: all;
+transition-duration: 3px;
+transition-timing-function: ease-in;
+transition-delay: 2s;
+}
+
+.fours-img{
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+margin-top: 3rem;
+}
+
+.one-img{
+    height: 14rem;
+    width: 13rem;
+border: 1px solid black;
+    font-family: monospace;
+    border-radius: 1rem;
+    transition: all;
+    transition-timing-function: ease-out;
+    transition-duration: 3s;
+    transition-delay: 1s;
+}
+
+.two-img{
+    height: 14rem;
+     width: 13rem;
+    border: 1px solid black;
+    font-family: monospace;
+    border-radius: 1rem;
+        transition: all;
+    transition-timing-function: ease-out;
+    transition-duration: 3s;
+    transition-delay: 1s;
+}
+
+.three-img{
+    height: 14rem;
+        width: 13rem;
+ border: 1px solid black;
+    font-family: monospace;
+    border-radius: 1rem;
+        transition: all;
+    transition-timing-function: ease-out;
+    transition-duration: 3s;
+    transition-delay: 1s;
+}
+
+.four-img{
+    height: 14rem;
+    width: 13rem;
+    border-radius: 1rem;
+    font-family: monospace;
+border: 1px solid black;
+    transition: all;
+    transition-timing-function: ease-out;
+    transition-duration: 3s;
+    transition-delay: 1s;
+}
+
+.imgs-cate{
+height: 10rem;
+width: 13rem;
+display: flex;
+align-items: center;
+justify-content: center;
+        border-top-right-radius:1rem ;
+            border-top-left-radius:1rem ;
+}
+
+.imgs-name{
+    text-align: center;
+    font-weight: bolder;
+    color: green;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.tabel-all-prop{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.city{
+    color: green;
+    font-family: monospace;
+    font-size: 1.5rem;
+      text-align: center;
+       border-bottom: 2px dashed orange;
+}
+
+.citys{
+    color: green;
+    font-family: monospace;
+ font-size: 1.5rem;
+      text-align: center;
+             border-bottom: 2px dashed orange;
+}
+
+.cityss{
+    color: green;
+    font-family: monospace;
+ font-size: 1.5rem;
+      text-align: center;
+            border-bottom: 2px dashed orange;
+}
+
+.num-prop{
+      color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.our-propp{
+    font-size: 1.5rem;
+    color: green;
+    font-family: monospace;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.feat-propp{
+    font-size: 2rem;
+    color: black;
+    font-family: serif;
+    margin-top: 0.6rem;
+    text-align: center;
+}
+
+.four-our-prop-img{
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    margin-top: 5rem;
+}
+
+.one-prop-imgs{
+    height: 27rem;
+    width: 14rem;
+  border: 2px solid black;
+  border-radius: 20px;
+  transition: all;
+  transition-timing-function: ease;
+  transition-delay: 1s;
+}
+
+.two-prop-imgs{
+  height: 27rem;
+    width: 14rem;
+     border: 2px solid black;
+       border-radius: 20px;
+  transition: all;
+  transition-timing-function: ease;
+  transition-delay: 1s;
+}
+
+.three-prop-imgs{
+  height: 27rem;
+    width: 14rem;
+     border: 2px solid black;
+       border-radius: 20px;
+  transition: all;
+  transition-timing-function: ease;
+  transition-delay: 1s;
+}
+
+.four-prop-imgs{
+  height: 27rem;
+       width: 14rem;
+    border: 2px solid black;
+      border-radius: 20px;
+  transition: all;
+  transition-timing-function: ease;
+  transition-delay: 1s;
+}
+
+.imgs-prop-our{
+    width: 13.8rem;
+    height: 16rem;
+    border-top-left-radius: 20px;
+     border-top-right-radius: 20px;
+}
+
+.parasss{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+      margin-top: 6px;
+}
+
+.para-imgs-our-1{
+    text-align: left;
+    margin-left: 5px;
+    color: black;
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.para-imgs-our-2{
+    text-align: right;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:black;
+    font-weight: bolder;
+    margin-right: 5px;
+}
+
+.name-our{
+    text-align: center;
+    color: black;
+    font-family: monospace;
+    margin-top: 0px;
+
+}
+
+.parassss{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+      margin-top: 6px;
+}
+
+.para-imgs-our-11{
+    text-align: left;
+    margin-left: 5px;
+    color: black;
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.para-imgs-our-22{
+    text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:wheat;
+    font-weight: bolder;
+    margin-right: 5px;
+    background-color: green;
+    width: 4rem;
+    height: 2rem;
+    border-radius: 10px;
+        border: none;
+    transition: all;
+    transition-duration: 4s;
+    transition-timing-function: steps(3);
+}
+
+.para-imgs-our-22:hover{
+    background-color: greenyellow;
+    transform: translateY(6px);
+    border: none;
+}
+
+.cart-our{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:white;
+    font-weight: bolder;
+    background-color: green;
+    border-radius: 10px;
+    border: none;
+    
+    width: 9rem;
+    height: 2.5rem;
+    margin-top: -4px;
+    margin-left: 2.5rem;
+}
+
+.cart-our:hover{
+    background-color: greenyellow;
+    transform: rotateY(190deg);
+    border: none;
+}
+
+.main-video{
+    margin-top: 5rem;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-main{
+    width: 700px;
+    height: 30rem;
+}
+
+.best-place-main{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: auto;
+    height: 14rem;
+    background-color: rgb(68, 131, 5);
+    margin-top: 5rem;
+    transition: all;
+    transition-timing-function: steps(6);
+    transition-delay: 1s;
+}
+
+.best-head{
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+        background-color: rgb(68, 131, 5);
+}
+
+.get-button{
+     font-size: 1rem;
+    font-family: monospace;
+    color: white;
+    width: 11rem;
+    height: 4rem;
+    border-radius: 5rem;
+        background-color: black;
+}
+
+.testimonal{
+    color: green;
+    margin-top: 5rem;
+    font-size: 2rem;
+    font-family: monospace;
+    text-align: center;
+}
+
+.clients-help{
+    color: black;
+    font-size: 3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 1rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.swiper {
+      width: 90%;
+      height: 300px;
+    }
+
+    .swiper-slide {
+      background-color: #eee;
+      font-size: 24px;
+      border-radius: 10px;
+    }
+
+.circle{
+    background-color: green;
+    margin-left: 10px;
+    border-radius: 50%;
+    height: 3rem;
+    width: 3rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.para-slider{
+    color: green;
+    text-align: center;
+    font-size: 1rem;
+    background-color: #eee;
+    margin-top: 1rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.main-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #eee;
+    margin-top: 2rem;
+}
+
+.pick-slider{
+background-color: #eee;
+}
+
+.slider-img{
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+
+}
+
+.name-slider{
+    color: black;
+    font-size: 1.4rem;
+    background-color: #eee;
+}
+
+.slider-name{
+     color: green;
+     background-color: #eee;
+    font-size: 1rem;
+}
+
+.meat-head{
+   text-align: center;
+   color: green;
+   font-size: 2rem;
+   font-family: monospace;
+   margin-top: 5rem;
+   margin-bottom: 3rem;
+}
+
+.main-meat{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #0B1D51;
+    height: 40rem;
+}
+
+.one-agent{
+ height: 30rem;
+    width: 10rem;
+     background-color: palegreen;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+.two-agent{
+    height: 30rem;
+    width: 10rem;
+     background-color: palegreen;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+.three-agent{
+    height: 30rem;
+    width: 10rem;
+     background-color: palegreen;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+.four-agent{
+ height: 30rem;
+    width: 10rem;
+     background-color: palegreen;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+.five-agent{
+     height: 30rem;
+    width: 10rem;
+     background-color: palegreen;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+.agent-imgs{
+     height: 17rem;
+    width: 9.8rem;
+    border-top-left-radius: 1rem;
+       border-top-right-radius: 1rem;
+}
+
+.agent-name{
+    text-align: center;
+    color: navy;
+    background-color: palegreen;
+    font-size: 3rem;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 3rem;
+}
+
+.call-num{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.4rem;
+        background-color: palegreen;
+}
+
+.call{
+    color: black;
+    font-weight: bolder;
+    margin-left: 10px;
+    font-size: 1.4rem;
+        background-color: palegreen;
+}
+
+.number{
+    color: black;
+    font-weight: bolder;
+    margin-right: 10px;
+        background-color: palegreen;
+}
+
+.our-blog{
+    color: green;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+.all-blog{
+     color: black;
+    font-family: monospace;
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 2rem;
+    animation: blogs 3s ease-in-out infinite;
+}
+
+.nav-bottom{
+    height: 15rem;
+    width: auto;
+    background-color: #0B1D51;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+.nav-bottom-1{
+    height: 6rem;
+    width: auto;
+    background-color: #0B1D51;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.nav-bottom-2{
+    height: 6rem;
+    width: auto;
+    background-color: #0B1D51;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.b11{
+    color: orange;
+}
+
+/*responive*/
+
+@media(max-width:850px){
+    .container-main-nav{
+        flex-direction: column;
+        text-align: center;
+    height: 14rem;
+    width: auto;
+    font-weight: bolder;
+    background-color: #0B1D51;
+    }
+    .location-nav{
+text-align: center;
+margin-bottom: -1rem;
+    height: 4rem;
+    width: auto;
+    background-color: #0B1D51;
+    color:white;
+    font-size: 1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;   
+}
+.contact-nav{
+    text-align: center;
+    height: 4rem;
+    width: 8rem;
+    background-color: #0B1D51;
+    color:white;
+    font-size: 1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;   
+}
+.social-nav{
+    text-align: center;
+    height: 4rem;
+    width: auto;
+    background-color: #0B1D51;
+    color:white;
+    font-size: 1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;   
+}
+.logo-img{
+    height: 3rem;
+    width: 8rem;
+}
+.nav-item{
+    font-size: 1rem;
+}
+.button-nav-search{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+}
+
+@media(max-width:470px){
+.two-button{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.buy-prop{
+    margin-bottom: 5px;
+    margin-right: 0.4rem;
+}
+.rent-prop{
+    margin-top: 0px;
+    margin-left: -0.5rem;
+}
+
+}
+
+@media(max-width:1050px){
+.one-buttons{
+    height: 4rem;
+    width: 9rem;
+}
+.two-buttons{
+    height: 4rem;
+     width: 9rem;
+}
+.three-buttons{
+    height: 4rem;
+     width: 9rem;
+}
+.four-buttons{
+    height: 4rem;
+     width: 9rem;
+}
+.five-buttons{
+    height: 4rem;
+    width: 9rem;
+}
+.fours-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.one-img{
+    height: 4rem;
+     width: 10rem;
+        border: 1px solid black;
+}
+.two-img{
+    height: 4rem;
+     width: 10rem;
+          margin-left: 5px;
+              border: 1px solid black;
+}
+.three-img{
+    height: 4rem;
+     width: 10rem;
+          margin-left: 5px;
+              border: 1px solid black;
+}
+.four-img{
+    height: 4rem;
+     width: 10rem;
+     margin-left: 5px;
+         border: 1px solid black;
+}
+.imgs-cate{
+        height: 4rem;
+     width: 10rem;
+}
+
+.about-main{
+margin-top: 5rem;
+}
+
+.about-img-name{
+display: flex;
+}
+
+.about-1-img{
+margin-left: 5px;
+}
+
+.lamp-img{
+    width: 15rem;
+    height: 38rem;
+}
+
+.about-name{
+    color: green;
+    font-size: 2rem;
+    font-family: monospace;
+    margin-left: 1rem;
+}
+
+.about-head{
+    font-size: 3rem;
+    color: black;
+    margin-left: -8rem;
+    margin-top: 3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.abouts-picks{
+margin-top: -26rem;
+
+}
+
+.about-para{
+    font-size: 1.3rem;
+    text-align: left;
+    margin-left: 17rem;
+    margin-top: 1rem;
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.view-img{
+    width: 25rem;
+    height: 15rem;
+    margin-left: 19rem;
+    margin-right: 0rem;
+}
+}
+
+@media(max-width:590px){
+.nav-bottom{
+    height: 20rem;
+    width: auto;
+}
+.nav-bottom-1{
+    margin-bottom: 2rem;
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.8rem;
+}
+.nav-bottom-2{
+    text-align: center;
+    font-size: 0.8rem;
+}
+}
+
+@media(max-width:510px){
+.nav-bottom{
+    height: 20rem;
+    width: auto;
+    flex-direction: column;
+}
+.nav-bottom-1{
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.8rem;
+}
+.nav-bottom-2{
+    text-align: center;
+    font-size: 0.8rem;
+}
+}
+
+@media(max-width:780px){
+.five-button{
+    flex-direction: column;
+    height: 21rem;
+    width: auto;
+    background-color: aquamarine;
+}
+.one-buttons{
+    height: 4rem;
+    width: 16rem;
+    font-size: 1rem;
+    border-radius: 0px;
+}
+.two-buttons{
+    height: 4rem;
+    width: 16rem;
+    font-size: 1rem;
+     border-radius: 0px;
+}
+.three-buttons{
+    height: 4rem;
+     width: 16rem;
+    font-size: 1rem;
+     border-radius: 0px;
+}
+.four-buttons{
+    height: 4rem;
+      width: 16rem;
+    font-size: 1rem;
+     border-radius: 0px;
+}
+.five-buttons{
+    height: 4rem;
+    width: 16rem;
+    font-size: 1rem;
+     border-radius: 0px;
+}
+.explore{
+    text-align: center;
+    font-size: 1.6rem;
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 1rem;
+}
+    .fours-img{
+    flex-direction: column;
+    height: 40rem;
+    width: auto;
+    background-color: aqua;
+}
+.one-img{
+    height: 8rem;
+    width: auto;
+}
+.two-img{
+      height: 8rem;
+    width: auto;
+    margin-top: 1rem;
+}
+.three-img{
+    height: 8rem;
+    width: auto;
+        margin-top: 1rem;
+}
+.four-img{
+    height: 8rem;
+    width: auto;
+        margin-top: 1.5rem;
+}
+.tabel-all-prop{
+  flex-direction: column;
+  margin-top: 5rem;
+}
+
+.main-video{
+    margin-top: 3rem;
+}
+
+.video-main{
+    width: 20rem;
+    height: 20rem;
+}
+}
+
+@media(max-width:940px){
+    .four-our-prop-img{
+        flex-direction: column;
+    }
+    .two-prop-imgs{
+margin-top: 10px;
+width: 350px;
+height: 27rem;
+    }
+        .three-prop-imgs{
+margin-top: 10px;
+width: 350px;
+height: 27rem;
+    }
+        .four-prop-imgs{
+margin-top: 10px;
+width: 350px;
+height: 27rem;
+    }
+            .one-prop-imgs{
+margin-top: 10px;
+width: 350px;
+height: 27rem;
+    }
+    .imgs-prop-our{
+height: 16rem;
+width: 346px;
+    }
+    .cart-our{
+        margin-left: 100px;
+    }
+}
+
+@media(max-width:730px){
+    .best-place-main{
+        flex-direction: column;
+    }
+    .best-head{
+        font-size: 1.4rem;
+    }
+}
+
+@media(max-width:880px){
+.main-meat{
+    flex-direction: column;
+    height: 165rem;
+    width: auto;
+}
+.one-agent, .two-agent, .three-agent, .four-agent, .five-agent{
+    width: 320px;
+}
+.agent-imgs{
+    width: 318px;
+}
+}
+
+/*Animation*/
+
+.location-nav:hover{
+color: orange;
+}
+
+.contact-nav:hover{
+color: orange;
+}
+
+.social-nav:hover{
+color: orange;
+}
+
+.nav-item:hover{
+    text-decoration: underline;
+}
+
+.button-nav-search:hover{
+    transform: translateY(3px);
+    background-color: rgb(9, 179, 9);
+}
+
+.button-nav:hover{
+    transform: translateY(3px);
+    background-color: rgb(9, 179, 9);
+}
+
+.one-img:hover{
+    background-color: palevioletred;
+}
+
+.two-img:hover{
+    background-color: palevioletred;
+}
+
+.three-img:hover{
+    background-color: palevioletred;
+}
+
+.four-img:hover{
+    background-color: palevioletred;
+}
+
+.imgs-name:hover{
+        background-color: palevioletred;
+}
+
+.check{
+    margin-top: 5rem;
+}
+
+.best-head:hover{
+    color: yellow;
+    
+}
+
+.get-button:hover{
+    background-color: white;
+    color: black;
+}
+
+.one-buttons:hover{
+    transform: translateY(4px);
+    background-color: aquamarine;
+}
+.two-buttons:hover{
+    transform: translateY(4px);
+    background-color: aquamarine;
+}
+.three-buttons:hover{
+    transform: translateY(4px);
+    background-color: aquamarine;
+}
+.four-buttons:hover{
+    transform: translateY(4px);
+    background-color: aquamarine;
+}
+.five-buttons:hover{
+    transform: translateY(4px);
+    background-color: rgb(6, 184, 6);
+}
+
+.oakberry-cate:hover{
+    transform:rotate(3deg);
+}
+
+.one-img:hover{
+  transform: rotateY(360deg);
+}
+
+.two-img:hover{
+  transform: rotateY(360deg);
+}
+
+.three-img:hover{
+  transform: rotateY(360deg);
+}
+
+.four-img:hover{
+  transform: rotateY(360deg);
+}
+
+.city:hover{
+  color: rgb(12, 82, 12);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.citys:hover{
+  color: rgb(12, 82, 12);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.cityss:hover{
+  color: rgb(12, 82, 12);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.num-prop:hover{
+    color: rgb(75, 18, 18);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.our-propp:hover{
+    font-weight: bolder;
+}
+
+.feat-propp:hover{
+    font-weight: bolder;
+}
+
+.one-prop-imgs:hover{
+    transform: translateY(2px);
+}
+
+.two-prop-imgs:hover{
+    transform: translateY(2px);
+}
+
+.three-prop-imgs:hover{
+    transform: translateY(2px);
+}
+
+.four-prop-imgs:hover{
+    transform: translateY(2px);
+}
+
+.one-agent:hover{
+  transform: rotateY(190deg);
+}
+
+.two-agent:hover{
+    transform: rotateY(190deg);
+}
+
+.three-agent:hover{
+    transform: rotateY(190deg);
+}
+
+.four-agent:hover{
+    transform: rotateY(190deg);
+}
+
+.five-agent:hover{
+    transform: rotateY(190deg);
+}
+
+@keyframes animate1 {
+    from{
+        transform: rotate(0deg);
+    }
+     to{
+        transform: rotateY(360deg);
+    }
+}
+
+@keyframes blogs {
+    from{
+        transform: rotate(0deg);
+    }
+     to{
+        transform: rotateY(360deg);
+    }
+}
+
+
+.get-button{
+    border: none;
+}
+
+.explore:hover{
+    transform: translateY(4px);
+  color: gold;
+    font-weight: bolder;
+}
